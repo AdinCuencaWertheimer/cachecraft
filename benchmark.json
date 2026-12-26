@@ -1,0 +1,26 @@
+[
+  {
+    "clients": 1,
+    "commands": 2000,
+    "seconds": 0.197,
+    "ops_per_second": 10151,
+    "median_us": 82.8,
+    "p95_us": 161.6
+  },
+  {
+    "clients": 4,
+    "commands": 8000,
+    "seconds": 0.3088,
+    "ops_per_second": 25903,
+    "median_us": 139.4,
+    "p95_us": 248.8
+  },
+  {
+    "clients": 8,
+    "commands": 16000,
+    "seconds": 0.6461,
+    "ops_per_second": 24766,
+    "median_us": 285.6,
+    "p95_us": 604.3
+  }
+]

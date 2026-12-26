@@ -1,0 +1,8 @@
+node_modules/
+*.snapshot*
+*.pdb
+*.exe
+__pycache__/
+*.obj
+*.o
+*.lib
